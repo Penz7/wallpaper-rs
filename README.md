@@ -90,3 +90,7 @@ powershell -ExecutionPolicy Bypass -File installer\build.ps1
 Ending a process is the surest way to return its memory, so everything heavy lives in a short-lived one. Videos are decoded by Media Foundation on the GPU and drawn by the Direct3D 11 video processor. Each frame is decoded once, however many monitors show it.
 
 The window sits between the desktop icons and the wallpaper. This relies on undocumented Windows behaviour, so a future Windows update could break it.
+
+## License
+
+[MIT](LICENSE) © 2026 DatC

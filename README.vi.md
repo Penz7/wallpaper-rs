@@ -90,3 +90,7 @@ powershell -ExecutionPolicy Bypass -File installer\build.ps1
 Kết thúc tiến trình là cách chắc chắn nhất để trả RAM, nên mọi phần nặng đều nằm trong tiến trình ngắn hạn. Video được Media Foundation giải mã trên GPU và vẽ bằng bộ xử lý video của Direct3D 11. Mỗi khung hình chỉ giải mã một lần, dù hiện trên bao nhiêu màn hình.
 
 Cửa sổ video nằm giữa icon desktop và hình nền. Cách này dựa vào hành vi không được Microsoft công bố, nên một bản cập nhật Windows sau này có thể làm nó ngừng hoạt động.
+
+## Giấy phép
+
+[MIT](LICENSE) © 2026 DatC

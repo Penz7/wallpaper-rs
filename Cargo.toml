@@ -5,6 +5,7 @@ edition = "2024"
 description = "Ultra-light live wallpaper for Windows 11"
 repository = "https://github.com/Penz7/wallpaper-rs"
 readme = "README.md"
+license = "MIT"
 
 [dependencies]
 eframe = { version = "0.38.1", default-features = false, features = ["glow"] }

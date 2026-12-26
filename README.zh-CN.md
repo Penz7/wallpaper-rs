@@ -90,3 +90,7 @@ powershell -ExecutionPolicy Bypass -File installer\build.ps1
 结束进程是归还内存最可靠的方式，因此所有占用较大的部分都放在短期运行的进程中。视频由 Media Foundation 在 GPU 上解码，并由 Direct3D 11 视频处理器绘制。无论有多少个屏幕，每一帧都只解码一次。
 
 视频窗口位于桌面图标和壁纸之间。这依赖于 Windows 未公开的行为，未来的系统更新可能会使其失效。
+
+## 许可证
+
+[MIT](LICENSE) © 2026 DatC
