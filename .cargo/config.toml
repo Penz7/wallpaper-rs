@@ -1,0 +1,3 @@
+# Include the C runtime, so the app runs on computers without the VC++ package.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
